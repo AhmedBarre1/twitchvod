@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "workspaces": [
-    "apps/*",
+    "apps/web",
     "packages/*"
   ],
   "scripts": {
@@ -15,12 +15,20 @@
   "devDependencies": {
     "eslint-config-custom": "workspace:*",
     "prettier": "latest",
-    "turbo": "latest"
+    "saas": "^1.0.0",
+    "sass": "^1.54.4",
+    "turbo": "latest",
+    "web": "^0.0.2"
   },
   "engines": {
     "npm": ">=7.0.0",
     "node": ">=14.0.0"
   },
-  "dependencies": {},
+  "dependencies": {
+    "autoprefixer": "^10.4.8",
+    "postcss": "^8.4.16",
+    "react-player": "^2.10.1",
+    "tailwindcss": "^3.1.8"
+  },
   "packageManager": "pnpm@7.9.0"
 }
