@@ -1,10 +1,11 @@
-import { Button } from "ui";
-
+import Video from '../components/Video';
+import Nav from "../components/Nav"
 export default function Web() {
+
   return (
-    <div>
-      <h1>Web</h1>
-      <Button />
+    <div className="bg-red-300 flex">
+   <Nav/>
+   <Video/>
     </div>
   );
 }
